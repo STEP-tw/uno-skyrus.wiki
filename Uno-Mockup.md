@@ -1,3 +1,6 @@
 ![Mockup-1](https://github.com/STEP-tw/uno-skyrus/blob/master/wiki/mockup_1.jpg)
-![Mockup-1](https://github.com/STEP-tw/uno-skyrus/blob/master/wiki/mockup_1.jpg)
-![Mockup-1](https://github.com/STEP-tw/uno-skyrus/blob/master/wiki/mockup_1.jpg)
+![Mockup-1](https://github.com/STEP-tw/uno-skyrus/blob/master/wiki/mockup_2.jpg)
+![Mockup-1](https://github.com/STEP-tw/uno-skyrus/blob/master/wiki/mockup_3.jpg)
+![Mockup-1](https://github.com/STEP-tw/uno-skyrus/blob/master/wiki/mockup_4.jpg)
+![Mockup-1](https://github.com/STEP-tw/uno-skyrus/blob/master/wiki/mockup_5.jpg)
+![Mockup-1](https://github.com/STEP-tw/uno-skyrus/blob/master/wiki/mockup_6.jpg)
