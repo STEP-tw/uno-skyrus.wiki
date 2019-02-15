@@ -1,1 +1,1 @@
-![User Journey](https://github.com/STEP-tw/uno-skyrus/blob/master/wiki/user_jouney.jpg)
+[[images/user_jouney.jpg]]
